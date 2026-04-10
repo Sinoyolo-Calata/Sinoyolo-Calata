@@ -1,6 +1,6 @@
 👋 Hi I am Sinoyolo Calata
 🎓Diploma In Information Technology Student at Belgium Campus Itversity
-📊Passionate about Data Science and AI
+📊Passionate about Data Science
 💼Seeking an intership or graduate program to expand my skill set
 🚀Skills
 Web development (HTML,CSS)
