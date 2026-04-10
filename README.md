@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi I am Sinoyolo Calata
+🎓Diploma In Information Technology Student at Belgium Campus Itversity
+📊Passionate about Data Science and AI
+💼Seeking an intership or graduate program to expand my skill set
+🚀Skills
+Web development (HTML,CSS)
+Database Management
+Data Analysis and Visualization
+Tools: Visual Studio Code, Virtualbox, Cisco Packet Tracer
+Operating Systems: Windows, Ubuntu, Kali Linux
+Data & Database: Microsoft Excel, Microsoft Power BI, SQL
+Stimulation: TinkerCad
+CV: 
 
-<!--
-**Sinoyolo-Calata/Sinoyolo-Calata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
