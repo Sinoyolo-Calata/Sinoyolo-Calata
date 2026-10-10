@@ -10,7 +10,7 @@ Tools: Visual Studio Code, Virtualbox, Cisco Packet Tracer
 Operating Systems: Windows, Ubuntu, Kali Linux
 Data & Database: Microsoft Excel, Microsoft Power BI, SQL
 Stimulation: TinkerCad
-CV: https://github.com/Sinoyolo-Calata/CV/blob/main/Sinoyolo_Calata_CV.pdf
+
 
 
 
